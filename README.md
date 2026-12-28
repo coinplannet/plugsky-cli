@@ -87,5 +87,6 @@ MIT
 - Website: https://plugsky.com
 - API docs: https://plugsky.com/docs
 - Pricing: https://plugsky.com/pricing
+- Downloads: https://plugsky.com/downloads
 - Model catalogue: https://plugsky.com/models
 - Research: https://plugsky.com/research
